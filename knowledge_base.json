@@ -1,0 +1,49 @@
+{
+  "_comment": "Each FAQ entry has trigger keywords (for matching) and an EXACT answer that gets auto-sent verbatim. Never let the model paraphrase these live -- edit the text here if it needs to change. This is what keeps auto-send safe: the bot picks WHICH answer to send, but doesn't write it on the fly.",
+  "about": {
+    "keywords": [
+      "who are you",
+      "what do you do",
+      "about you",
+      "who is this"
+    ],
+    "answer": "Hi! I'm Mrs. Chief of Staff, [Your Name]'s assistant bot. I can answer common questions about [your business/channel] right away, or pass your message along if it needs a personal reply. What can I help with?"
+  },
+  "pricing": {
+    "keywords": [
+      "price",
+      "pricing",
+      "cost",
+      "how much",
+      "rate",
+      "fee"
+    ],
+    "answer": "Consultation rate is $100/hr. For project-based work, pricing depends on scope -- happy to pass your details along for a custom quote."
+  },
+  "schedule": {
+    "keywords": [
+      "when is",
+      "next signal",
+      "schedule",
+      "what time"
+    ],
+    "answer": "Daily updates post at 8:00 AM GMT in the channel."
+  },
+  "refund": {
+    "keywords": [
+      "refund",
+      "money back",
+      "cancel my"
+    ],
+    "answer": "For refund requests, please reply with your transaction ID and I'll flag this for [Your Name] to review personally -- refunds aren't something I can process automatically.",
+    "always_notify_owner": true
+  },
+  "website": {
+    "keywords": [
+      "website",
+      "link",
+      "site"
+    ],
+    "answer": "You can find everything here: example.com"
+  }
+}

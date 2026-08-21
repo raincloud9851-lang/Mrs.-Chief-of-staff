@@ -1,0 +1,7 @@
+python-telegram-bot==22.5
+openai>=1.30.0
+python-dotenv>=1.0.0
+gspread>=6.1.0
+google-auth>=2.29.0
+langdetect>=1.0.9
+apscheduler>=3.10.4
